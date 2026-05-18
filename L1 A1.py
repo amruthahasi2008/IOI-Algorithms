@@ -1,0 +1,7 @@
+print("Hello World")
+print("Amrutha")
+print("My Hobby is playing k")
+print(4)
+print("The addition of the two numbers is ", 4)
+print("\n Hello Everyone")
+print("Hello Everyone",end = "!")
